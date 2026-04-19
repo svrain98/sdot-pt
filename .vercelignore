@@ -1,0 +1,23 @@
+# Vercel 배포 제외 — .gitignore 와 달리 public/videos 등 대용량 에셋은 포함해서 배포
+# (.vercelignore 가 존재하면 Vercel CLI 가 .gitignore 대신 이 파일을 사용한다)
+
+# 빌드 산출물 — Vercel 이 원격에서 재빌드
+node_modules/
+.next/
+out/
+
+# 개발 전용
+.env*.local
+.env
+*.log
+
+# 에디터
+.vscode/
+.idea/
+.DS_Store
+
+# TS 캐시
+*.tsbuildinfo
+
+# git
+.git/
