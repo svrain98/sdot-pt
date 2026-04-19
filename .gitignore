@@ -29,17 +29,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# 대용량 발표 에셋 — 리포에 포함하지 않음, scripts/copy-assets.sh 로 재구성
-public/videos/*.mp4
-public/videos/*.mov
-public/videos/*.webm
-public/images/figures/*.png
-public/images/figures/*.svg
-public/images/thumbnails/*.jpg
-public/images/palantir_objects.png
-public/images/decision_card_ui.png
-public/data/compression_stats.json
-public/data/triples_sample.jsonld
-public/data/decision_points.json
-public/data/c2_status.json
+# 대용량 발표 에셋 — 로컬 파일 포함
+# (영상, 이미지, 데이터 모두 리포에 포함)
 .omc/
