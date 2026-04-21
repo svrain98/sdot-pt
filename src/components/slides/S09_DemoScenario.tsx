@@ -21,7 +21,7 @@ export default function S09_DemoScenario({ meta, active }: SlideProps) {
           <h2 className="text-[64px] font-black tracking-heading text-fg leading-[1.1]">
             데모 시나리오: 아우디우카 전투
           </h2>
-          <p className="mt-6 text-[28px] text-fg-muted">같은 축선, 두 번의 실패</p>
+          <p className="mt-6 text-[28px] text-fg-muted">시뮬레이션으로 검증한 S-DOT 의 판단</p>
         </motion.div>
       </div>
     </SlideFrame>

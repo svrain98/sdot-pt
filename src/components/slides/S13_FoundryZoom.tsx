@@ -20,7 +20,7 @@ export default function S13_FoundryZoom({ meta }: SlideProps) {
           Stage 2 · Palantir Foundry · Ontology
         </div>
         <h2 className="mt-3 rounded-card border border-border bg-black/80 px-5 py-3 text-[36px] font-black leading-[1.1] tracking-heading text-fg backdrop-blur-sm">
-          16 Object Types —{" "}
+          16 Object Types — 수많은 전장 데이터를 잇는{" "}
           <span className="text-accent">Traceability 그래프</span>
         </h2>
       </motion.div>

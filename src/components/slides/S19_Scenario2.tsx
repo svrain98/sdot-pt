@@ -16,18 +16,18 @@ import type { SlideProps } from "@/types/slide";
 const PIPELINE_STEPS = [
   {
     n: "01",
-    head: "Traceability 조회",
-    body: "1파 교훈·AAR 이 RDF 로 남아있음. 동일 축선 기동 = 경고 시그널.",
+    head: "Traceability — 1파 사례 매칭",
+    body: "수많은 전장 데이터 중 1파 진격·전멸 AAR 을 Foundry 온톨로지에서 즉시 매칭. 동일 축선 재진입 = 경고 시그널.",
   },
   {
     n: "02",
     head: "LLM 위협 평가",
-    body: "AIP Logic 이 장갑·무기 제원 DB 와 교전 이력을 결합, 위협 레벨 산출.",
+    body: "AIP Logic 이 장갑·무기 제원 DB 와 교전 이력을 결합해 위협 레벨을 산출하고 최적 타격 수단을 추천.",
   },
   {
     n: "03",
-    head: "지휘관 결심",
-    body: "Fire Mission 자동 생성 → APPROVE → CFF 상향, 반응 시간 단축.",
+    head: "AI 타격 추천 → 지휘관 결심",
+    body: "Fire Mission 자동 생성 → APPROVE → CFF 상향. AI 의 추천이 결심을 지원한다.",
   },
 ];
 
@@ -77,19 +77,25 @@ export default function S19_Scenario2({ meta, active, step }: SlideProps) {
                 transition={{ duration: 0.5 }}
               >
                 <div className="inline-block rounded-card border border-accent/60 bg-black/70 px-3 py-1.5 text-[18px] font-medium uppercase tracking-label text-accent backdrop-blur-sm">
-                  Scene 3 · S-DOT Replay · AIP Logic Engaged
+                  Simulation 2 · Result · Traceability + AIP Logic
                 </div>
                 <h2 className="mt-4 text-[56px] font-black leading-[1.1] tracking-heading text-fg drop-shadow-lg">
-                  이번엔 의미가{" "}
-                  <span className="text-accent">연결된다</span>
+                  시뮬레이션 결과 —{" "}
+                  <span className="text-accent">Traceability</span>가 잡아냈다
                 </h2>
                 <p className="mt-5 max-w-[560px] rounded-card bg-black/60 px-5 py-4 text-[21px] leading-[1.55] text-fg-muted backdrop-blur-sm">
-                  드론 피드가 RDF 로 정형화되고, Foundry 의 Object Graph 가{" "}
+                  2파 재진입 데이터가 들어오는 순간, Foundry Traceability 가{" "}
+                  <span className="font-bold text-fg">
+                    수많은 전장 데이터 중 1파 진격·전멸 AAR
+                  </span>
+                  을 매칭.{" "}
                   <span className="font-bold text-accent">
                     동일 경로 재진입
                   </span>
-                  을 즉시 매치. AIP 5단계가 LLM 위협평가 → Pk 계산 → Fire
-                  Mission 생성을 자동 수행한다.
+                  을 스스로 플래그했다. AIP 5단계가 LLM 위협평가 → Pk 계산 →
+                  Fire Mission 생성 →{" "}
+                  <span className="font-bold text-accent">AI 타격 추천</span>
+                  까지 자동 수행 — 실제 전장에서 요구되는 판단 흐름과 부합했다.
                 </p>
 
                 {/* step 0 에선 안내 힌트, step 2 에선 APPROVE 배너 */}
@@ -105,7 +111,7 @@ export default function S19_Scenario2({ meta, active, step }: SlideProps) {
                     transition={{ duration: 0.55, delay: 0.6 }}
                     className="mt-6 inline-block rounded-card border border-accent bg-accent/15 px-5 py-3 text-[22px] font-black tracking-heading text-accent backdrop-blur-sm"
                   >
-                    지휘관 결심 · APPROVE → CFF
+                    AI 타격 추천 · APPROVE → CFF
                   </motion.div>
                 )}
               </motion.div>

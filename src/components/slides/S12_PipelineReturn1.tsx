@@ -39,8 +39,8 @@ export default function S12_PipelineReturn1({ meta }: SlideProps) {
         transition={{ duration: 0.5, delay: 0.55 }}
       >
         <p className="rounded-card border border-border bg-black/80 px-6 py-3 text-[26px] font-medium leading-[1.3] text-fg-muted backdrop-blur-sm">
-          시맨틱 데이터가 도착하는 곳 —{" "}
-          <span className="text-accent">Foundry 온톨로지</span>
+          온톨로지 데이터가 쌓이는 곳 —{" "}
+          <span className="text-accent">Foundry 빅데이터 플랫폼</span>
         </p>
       </motion.div>
     </SlideFrame>

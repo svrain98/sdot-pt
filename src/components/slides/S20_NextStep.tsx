@@ -5,20 +5,20 @@ import SlideFrame from "@/components/deck/SlideFrame";
 import type { SlideProps } from "@/types/slide";
 
 // 20 — Next Step · 왜 '전체'여야 하는가
-// 스크립트 슬라이드 11 기반: 시맨틱 변환 · 온톨로지 · LLM 세 가지가 하나로 연결될 때
-// 기존 ISR→C2 가 '의미 기반 지휘결심 루프' 로 바뀐다. S-DOT 는 그 연결을 제공한다.
+// 스크립트 슬라이드 11 기반: 온톨로지 변환 · 빅데이터 플랫폼 · LLM 세 가지가 하나로 연결될 때
+// 기존 ISR→C2 가 '온톨로지 기반 지휘결심 루프' 로 바뀐다. S-DOT 는 그 연결을 제공한다.
 const PILLARS = [
   {
     n: "01",
-    key: "시맨틱 변환",
+    key: "온톨로지 변환",
     head: "영상·음성 → RDF Triple",
-    body: "Edge VLM 이 드론 영상을 기계가 읽을 수 있는 의미로 바꾼다. (61MB → 88B)",
+    body: "Edge VLM 이 드론 영상을 기계가 읽을 수 있는 온톨로지 데이터로 바꾼다. (61MB → 88B)",
   },
   {
     n: "02",
-    key: "온톨로지",
-    head: "조각 데이터 → 맥락 그래프",
-    body: "16 Object Type 으로 연결된 Foundry 온톨로지가 과거 · 현재를 이어준다.",
+    key: "온톨로지 빅데이터",
+    head: "조각 데이터 → Traceability 그래프",
+    body: "16 Object Type 으로 연결된 Foundry 플랫폼이 전장의 모든 데이터를 추적 가능하게 이어준다.",
   },
   {
     n: "03",
@@ -46,10 +46,10 @@ export default function S20_NextStep({ meta, active, step }: SlideProps) {
             세 가지가 <span className="text-accent">하나</span>로 연결될 때
           </h2>
           <p className="mt-3 max-w-[1100px] text-[22px] leading-[1.6] text-fg-muted">
-            시맨틱 변환 · 온톨로지 · LLM — 이 셋 중 하나만 있어도 완성되지 않는다.
-            S-DOT 는 <span className="font-bold text-fg">셋을 하나의 파이프라인</span>으로
+            온톨로지 변환 · 빅데이터 플랫폼 · LLM — 이 셋 중 하나만 있어도 완성되지 않는다.
+            S-DOT 는 <span className="font-bold text-fg">셋을 하나의 플랫폼</span>으로
             묶어, 기존 ISR → C2 경로를{" "}
-            <span className="font-bold text-accent">의미 기반 결심 루프</span>로
+            <span className="font-bold text-accent">온톨로지 기반 결심 루프</span>로
             바꾼다.
           </p>
         </motion.div>
@@ -92,9 +92,9 @@ export default function S20_NextStep({ meta, active, step }: SlideProps) {
           <div className="text-center text-[26px] font-black leading-[1.3] tracking-heading text-fg">
             S-DOT ={" "}
             <span className="text-accent">
-              Semantic · Ontology · LLM
+              Ontology · Big Data · LLM
             </span>{" "}
-            — 하나의 의미 전송 체계
+            — 하나의 온톨로지 빅데이터 플랫폼
           </div>
         </motion.div>
       </div>

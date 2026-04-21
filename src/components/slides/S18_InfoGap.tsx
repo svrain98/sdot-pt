@@ -7,26 +7,29 @@ import { VIDEO } from "@/lib/assets";
 import { useDeckStore } from "@/lib/store";
 import type { SlideProps } from "@/types/slide";
 
-// 18 — 정보 단절 · 왜 같은 길로 다시 들어갔는가 (3-step 리허설 플로우)
-// ─ step 0 : "2제대 · T-72B3 4대 · BMP-2 6대 / 왜 똑같은 길로 다시 들어갔을까?"
-//            타이틀 노출 + 영상(0s) 첫 프레임 정지
+// 18 — 2파 재진입 시뮬레이션 셋업 (3-step 리허설 플로우)
+// 스토리: 실제 역사에서 러시아 2제대가 같은 축선으로 재진입했다. 이 재진입 데이터를
+//         S-DOT 에 그대로 넣고 시뮬레이션을 돌리면, Foundry Traceability 가 1파 기록과
+//         연결해 동일 경로 재진입을 스스로 식별할 수 있는가. 다음 장에서 실제 결과와
+//         부합하는지 확인한다.
+// ─ step 0 : 타이틀 노출 + 영상(0s) 첫 프레임 정지
 // ─ step 1 : 타이틀 hide + 영상 0~4s 전면 재생 (loop 없음)
-// ─ step 2 : 영상 끝 → 타이틀 복귀 + DATA/COMMS/DOCTRINE 3카드 + 귀결 문장
+// ─ step 2 : 영상 끝 → 타이틀 복귀 + INPUT / QUESTION / CHECK 3카드 + 귀결 문장
 const GAPS = [
   {
-    tag: "DATA",
-    head: "1파 교훈이 남지 않았다",
-    body: "실시간 탐지·교전·결과가 RDF 로 정형화되지 않아 AAR 공유가 늦었다.",
+    tag: "INPUT",
+    head: "러시아 2제대 재진입 데이터",
+    body: "T-72B3 4대 · BMP-2 6대, AXIS-NORTH 동일 축선. 1시간 10분 뒤 같은 길로 들어오는 실제 기록.",
   },
   {
-    tag: "COMMS",
-    head: "C2 통신 두절",
-    body: "전방 제대의 보고가 상급 부대까지 도달하기 전에 전파가 끊겼다.",
+    tag: "QUESTION",
+    head: "Traceability 가 잡아내는가",
+    body: "1파 기록과 2파 입력을 Foundry 온톨로지 위에서 비교할 때, 동일 경로 재진입을 S-DOT 가 스스로 식별할 수 있는가.",
   },
   {
-    tag: "DOCTRINE",
-    head: "같은 축선 · 같은 기동 계획",
-    body: "2제대는 1파의 실패를 모른 채 AXIS-NORTH 로 동일 진입.",
+    tag: "CHECK",
+    head: "실제 결과와 부합하는지 확인",
+    body: "AIP Logic · LLM 위협평가 · 타격 추천 — 이 흐름이 현장의 상황 판단과 맞닿는지 다음 장에서 검증한다.",
   },
 ];
 
@@ -74,12 +77,12 @@ export default function S18_InfoGap({ meta, active, step }: SlideProps) {
               transition={{ duration: 0.5 }}
             >
               <div className="inline-block rounded-card border border-accent/60 bg-black/70 px-3 py-1.5 text-[18px] font-medium uppercase tracking-label text-accent backdrop-blur-sm">
-                Scene 2 · Wave 2 approaches · Same Axis
+                Simulation 2 · Russian Wave 2 Re-entry · Same Axis
               </div>
               <h2 className="mt-4 text-[64px] font-black leading-[1.05] tracking-heading text-fg drop-shadow-lg">
-                2제대 · T-72B3 4대 · BMP-2 6대
+                2제대가 같은 축선으로 다시 온다 —
                 <br />
-                <span className="text-accent">왜 똑같은 길로 다시 들어갔을까?</span>
+                <span className="text-accent">Traceability 가 잡아낼까?</span>
               </h2>
               {step === 0 && (
                 <div className="mt-5 font-mono text-[14px] uppercase tracking-[0.25em] text-accent/80">
@@ -129,9 +132,9 @@ export default function S18_InfoGap({ meta, active, step }: SlideProps) {
               className="mt-auto self-center rounded-card border border-border bg-black/85 px-6 py-3 backdrop-blur-sm"
             >
               <div className="text-[22px] text-fg">
-                <span className="text-fg-muted">같은 영상 피드가 있었지만 </span>
+                <span className="text-fg-muted">같은 드론 피드 + Foundry Traceability · </span>
                 <span className="font-bold text-accent">
-                  의미가 연결되지 않았다.
+                  S-DOT 의 판단이 실제 현장과 부합하는지 — 다음 장에서 확인.
                 </span>
               </div>
             </motion.div>

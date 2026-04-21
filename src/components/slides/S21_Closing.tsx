@@ -34,7 +34,7 @@ export default function S21_Closing({ meta, active }: SlideProps) {
             영상을 보내는 시대에서,
           </div>
           <div className="mt-3 text-[72px] font-black leading-[1.1] tracking-heading text-fg drop-shadow-lg">
-            <span className="text-accent">의미</span>를 보내는 시대로.
+            <span className="text-accent">온톨로지</span>로 통합하는 시대로.
           </div>
         </motion.div>
 
@@ -47,8 +47,8 @@ export default function S21_Closing({ meta, active }: SlideProps) {
         >
           <span className="font-bold text-fg">S-DOT</span> 는 그 전환의 시작입니다.
           <br />
-          시맨틱 · 온톨로지 · LLM 을 하나의 파이프라인으로 엮어,
-          전장에서의 모든 판단이 <span className="text-accent font-bold">의미</span>로
+          온톨로지 · 빅데이터 · LLM 을 하나의 플랫폼으로 엮어,
+          전장의 모든 데이터가 <span className="text-accent font-bold">맥락</span>으로
           이어지는 미래를 만들겠습니다.
         </motion.div>
 

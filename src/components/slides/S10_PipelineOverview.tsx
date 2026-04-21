@@ -21,7 +21,7 @@ export default function S10_PipelineOverview({ meta }: SlideProps) {
           S-DOT Pipeline · Overview
         </div>
         <h2 className="mt-3 max-w-[780px] rounded-card border border-border bg-black/70 px-6 py-4 text-[44px] font-black leading-[1.1] tracking-heading text-fg backdrop-blur-sm">
-          영상이 아닌 <span className="text-accent">의미</span>를 보낸다
+          영상이 아닌 <span className="text-accent">온톨로지 데이터</span>를 보낸다
         </h2>
       </motion.div>
 

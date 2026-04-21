@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "S-DOT — 제5회 육군 AI 아이디어 공모전 본선 발표",
   description:
-    "Edge AI 기반 초경량 시맨틱 전송 체계 (S-DOT) — 영상이 아닌 의미를 전송하다",
+    "Edge AI 기반 온톨로지 빅데이터 플랫폼 (S-DOT) — 전장의 모든 데이터를 온톨로지로 통합",
 };
 
 export default function RootLayout({

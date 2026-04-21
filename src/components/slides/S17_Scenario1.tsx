@@ -7,29 +7,33 @@ import { VIDEO } from "@/lib/assets";
 import { useDeckStore } from "@/lib/store";
 import type { SlideProps } from "@/types/slide";
 
-// 17 — 1파 시나리오 · 아우디우카 (3-step 리허설 플로우)
-// ─ step 0 : 좌측 텍스트 "러시아 1파 · AXIS-NORTH" 노출 + scenario_part1.mp4 첫 프레임 정지
+// 17 — 1파 시뮬레이션 · 아우디우카 (3-step 리허설 플로우)
+// 스토리: 러시아 1파 기동 데이터를 S-DOT 에 넣고 시뮬레이션을 돌려본 결과,
+//          AIP Logic 이 내놓은 방어 방안이 실제 2023-10-10 우크라이나 군의 대응과
+//          부합했다. 결과를 미리 보고 맞춘 것이 아니라, 같은 상황에서 같은 판단에
+//          도달했다는 검증.
+// ─ step 0 : 좌측 "1파 시뮬레이션" 타이틀 + 영상 첫 프레임 정지
 // ─ step 1 : 텍스트 fade-out → 영상 전면 재생 (소리 없이, 좌측 mask 도 걷어냄)
 // ─ step 2 : 영상 끝(또는 Space) → 좌측 텍스트 복귀 + 우측 BEAT 01/02/03 stagger in
 //            영상은 마지막 프레임에서 정지 유지 (loop 끔)
 const WAVE1_BEATS = [
   {
     code: "BEAT-01",
-    label: "접근",
-    head: "AXIS-NORTH · T-80BVM 6대 기동",
-    note: "아우디우카 북측 축선, 야간 기동 · 열상 탐지",
+    label: "입력",
+    head: "러시아 1파 기동 데이터",
+    note: "AXIS-NORTH · T-80BVM 6대 · 야간 기동. 드론 RDF 피드를 S-DOT 에 그대로 투입.",
   },
   {
     code: "BEAT-02",
-    label: "접촉",
-    head: "지뢰지대 + Stugna-P ATGM + FPV 복합 타격",
-    note: "우크라 1제대 방어선 교차화력, 저궤도 드론 RDF 피드 수신",
+    label: "S-DOT 추천",
+    head: "지뢰지대 + Stugna-P ATGM + FPV 교차 타격",
+    note: "AIP Logic 이 지형·보유 자산·교전 이력을 결합해 스스로 도출한 방어 방안.",
   },
   {
     code: "BEAT-03",
-    label: "결과",
-    head: "러시아 1제대 전멸",
-    note: "6대 전손 · C2 상향 보고 지연 / AAR 자료 누락",
+    label: "실제 결과와 부합",
+    head: "우크라이나 군이 현장에서 선택한 대응과 동일",
+    note: "2023-10-10 실제 AAR: 동일 교차화력 전술로 1제대 전멸. 같은 상황에서 같은 판단.",
   },
 ];
 
@@ -82,24 +86,28 @@ export default function S17_Scenario1({ meta, active, step }: SlideProps) {
                 transition={{ duration: 0.5 }}
               >
                 <div className="inline-block rounded-card border border-accent/60 bg-black/70 px-3 py-1.5 text-[18px] font-medium uppercase tracking-label text-accent backdrop-blur-sm">
-                  Scene 1 · Day 1 Wave 1 · Avdiivka 2023-10-10
+                  Simulation 1 · Ukrainian Response · Avdiivka 2023-10-10
                 </div>
                 <h2 className="mt-4 text-[60px] font-black leading-[1.1] tracking-heading text-fg drop-shadow-lg">
-                  러시아 1파,
+                  S-DOT 의 추천이
                   <br />
-                  <span className="text-accent">AXIS-NORTH 진입</span>
+                  <span className="text-accent">실제 대응과 부합했다</span>
                 </h2>
                 <p className="mt-5 max-w-[640px] rounded-card bg-black/55 px-5 py-4 text-[22px] leading-[1.6] text-fg-muted backdrop-blur-sm">
-                  T-80BVM 전차{" "}
-                  <span className="font-bold text-accent">6대</span>가 북측
-                  축선을 따라 기동.{" "}
+                  러시아 1파 기동 데이터를{" "}
+                  <span className="font-bold text-fg">S-DOT</span> 에 그대로
+                  넣고 시뮬레이션을 돌렸다. AIP Logic 이 스스로 내놓은 방어
+                  방안은{" "}
                   <span className="text-fg">
-                    지뢰지대 · Stugna-P ATGM · FPV 드론
+                    지뢰지대 · Stugna-P · FPV 교차 타격
                   </span>
-                  이 교차 타격을 가하며 1제대는{" "}
-                  <span className="font-bold text-accent">완전 전멸</span>한다.
+                  —{" "}
+                  <span className="font-bold text-accent">
+                    2023-10-10 실제 우크라이나 군이 현장에서 선택한 대응
+                  </span>
+                  과 부합했다.
                   <br />
-                  하지만 — 상향 보고는 늦었고, AAR 는 거의 남지 않았다.
+                  같은 상황에서 같은 판단에 도달했다는 검증이다.
                 </p>
                 {step === 0 && (
                   <div className="mt-5 font-mono text-[14px] uppercase tracking-[0.25em] text-accent/80">

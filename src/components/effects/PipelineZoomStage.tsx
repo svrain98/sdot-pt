@@ -52,7 +52,7 @@ const OVERLAY_META: Record<Exclude<PipelineMode, "overview">, OverlayMeta> = {
   edge: {
     src: VIDEO.DRONE_SEMANTIC,
     slot: "S11_drone_semantic_video",
-    caption: "Edge · 드론 영상 → 시맨틱 피드 (Gemini 2.5 Flash VLM)",
+    caption: "Edge · 드론 영상 → 온톨로지 데이터 (Gemini 2.5 Flash VLM)",
     contentMode: "video",
     // 슬라이드 11 진입 시 첫 프레임에서 2초 멈췄다가 재생 — "찰나의 정지" 연출
     initialHoldMs: 2000,
